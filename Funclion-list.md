@@ -5,3 +5,5 @@
 * セレクトソート
 * クイックソート
 * マージソート
+
+[Topにもどる](https://github.com/mori07/group_d_2016_gem/wiki)
